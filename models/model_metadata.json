@@ -1,0 +1,59 @@
+{
+  "model_name": "RF (n=200, depth=10, leaf=20)",
+  "pipeline_steps": [
+    "imputer",
+    "model"
+  ],
+  "feature_names": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents"
+  ],
+  "target_name": "SeriousDlqin2yrs",
+  "threshold": 0.2,
+  "split": {
+    "test_size": 0.2,
+    "stratified": true,
+    "random_state": 42,
+    "train_rows": 120000,
+    "test_rows": 30000
+  },
+  "cv_5fold_metrics_80pct": {
+    "val_roc_auc": 0.8635,
+    "val_roc_auc_std": 0.0028,
+    "val_average_precision": 0.4,
+    "oof_precision_at_threshold": 0.3912,
+    "oof_recall_at_threshold": 0.5032,
+    "oof_f1_at_threshold": 0.4402,
+    "oof_tp": 4036,
+    "oof_fn": 3985,
+    "oof_fp": 6281,
+    "oof_tn": 105698
+  },
+  "holdout_test_metrics_20pct": {
+    "roc_auc": 0.8681,
+    "average_precision": 0.407,
+    "precision_at_threshold": 0.3987,
+    "recall_at_threshold": 0.5032,
+    "f1_at_threshold": 0.4449,
+    "tp": 1009,
+    "fn": 996,
+    "fp": 1522,
+    "tn": 26473
+  },
+  "environment": {
+    "python": "3.10.6",
+    "scikit_learn": "1.7.2",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "joblib": "1.6.0"
+  },
+  "artifact_size_mb": 3.73
+}
