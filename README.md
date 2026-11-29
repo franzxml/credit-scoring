@@ -18,3 +18,12 @@ Gunakan dataset Give Me Some Credit dari Credit Fusion dan Will Cukierski. Kaggl
 | `Data Dictionary.xls` | Kamus kolom dan definisi variabel. |
 
 Folder `data/` disimpan secara lokal pada setiap salinan proyek.
+
+## Cara Menjalankan Purwarupa Demo (Streamlit)
+1. Pastikan Python sudah terinstal. Buka terminal di dalam folder proyek ini.
+2. Instal semua pustaka yang dibutuhkan dengan menjalankan perintah:
+   ```bash
+    pip install -r requirements.txt
+3.Jalankan aplikasi menggunakan perintah: 
+    python -m streamlit run app.py
+4.Aplikasi akan otomatis terbuka di browser. Gunakan menu di panel sebelah kiri untuk memuat profil sintetis dan menguji prediksi skor risiko
